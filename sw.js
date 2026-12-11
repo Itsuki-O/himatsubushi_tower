@@ -1,6 +1,6 @@
 // ひまつぶしの塔: ゲームの部品を端末に覚えさせる(一度開けばネットがなくても遊べる)
 // 新しい版を置いた時は、下の VERSION を変えると、次に開いた時に入れ替わる。
-const VERSION = 'v3.0-12';
+const VERSION = 'v3.0-13';
 const FILES = ['./', 'index.html', 'three.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
